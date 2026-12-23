@@ -1,0 +1,8 @@
+{
+  "in_delim": "自動判定",
+  "in_dec": "自動判定",
+  "in_enc": "自動判定",
+  "out_delim": "カンマ (,)",
+  "out_dec": "ピリオド (1.5)",
+  "out_enc": "UTF-8 (BOM付き・Excel向け)"
+}
